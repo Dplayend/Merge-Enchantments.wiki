@@ -1,0 +1,1 @@
+Merge Enchantments is a mod where you can mix and exclude the enchantments. some examples are `Sharpness, Smite and Bane of arthropods` `All types of Protection (Fire, Blast and Projectile)` `Silk Touch and Fortune` `Riptide with Channeling/Loyalty` `Density, Breach, Smite and Bane of Arthropods`
