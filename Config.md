@@ -22,7 +22,6 @@ https://github.com/user-attachments/assets/fb5ba1f6-7067-4bbf-a4e7-710041237512
 
 With the blackList you can exclude some enchantments with others, some like the exeptions for the vanilla enchants. To add a exeption you have to put `Enchantment=Enchantment`. For example I put that you cant combine `Unbreaking` and `Mending` the config file has to be like this. NOTE: this option will not work if `combineEnchantments` is true.
 ```json
-{
 "blackList": [
   "minecraft:unbreaking=minecraft:mending"
 ]
